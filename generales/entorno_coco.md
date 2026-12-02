@@ -10,7 +10,8 @@ propio con terminal (Node, npm, Python) y acceso al registro de npm.
 | Leer y editar ficheros de los workspaces | Sí (otros workspaces, con `cortex ws`: ver `AGENTS.md`) |
 | Consultar Snowflake con SQL | Sí, con el rol de la conversación |
 | Lint, formato, tipos y pruebas unitarias | Sí, en una copia en `/tmp` |
-| Pruebas de interfaz (Playwright), capturas y pruebas de carga | No: se anotan como pendientes en el fichero de la iteración |
+| Pruebas de interfaz (Playwright) y capturas | Por comprobar con las apps: el contenedor tiene Chromium en `/usr/bin/chromium` (la descarga de navegadores de Playwright está bloqueada). Edge y WebKit, no: se anotan como pendientes en el fichero de la iteración |
+| Pruebas de carga contra la app desplegada | No: el contenedor no llega a la URL de la app (lo bloquea su proxy de salida). Se anotan como pendientes en el fichero de la iteración |
 | Desplegar una app | No: se despliega con el script de cada repositorio y el usuario de servicio de la app |
 | Commit, push y pull | No: los hace el usuario desde el panel Git (`generales/git.md`) |
 | Recordar algo entre conversaciones | No: lo que deba perdurar va a un fichero versionado (reglas, iteración o pendientes) |

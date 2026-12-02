@@ -14,11 +14,16 @@ CoCo no tiene acceso al Git de los workspaces ni lee el token de GitHub.
 
 - Cada cambio en su propia rama, con su PR; nunca commit ni push directo a `main`. El merge lo hace
   el usuario.
+- Tras fusionar una PR, su rama ya no existe. Cada cambio nuevo empieza creando una rama nueva
+  desde `main` actualizado (pull), antes de que CoCo toque ningún fichero.
 - Lo que surge al probar y es del mismo tema sigue en la rama y la PR abiertas.
 - Cada workspace es un repositorio: un cambio que toca varios necesita la rama en cada uno. Se usa
   el mismo nombre de rama en todos.
 - Antes de cambiar ficheros, comprueba con el usuario que la rama está creada en cada workspace
   afectado.
+- En cada conversación nueva, ante la primera petición que cambie algo versionado en Git, lo
+  primero, antes de tocar ningún fichero, es recordar al usuario que compruebe que hay una rama
+  creada y abierta para ese cambio en cada workspace afectado, y esperar su confirmación.
 - `DocumentacionTransversal`: los cambios del día van a una sola rama
   (`documentacion-<proyecto>-AAAA-MM-DD`) y la PR se abre al final del día con todo lo acumulado.
   Cada commit incluye solo los ficheros de su proyecto.
