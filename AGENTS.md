@@ -13,13 +13,13 @@ fichero y añade solo lo propio de ese workspace.
 
 Lee solo lo necesario de cada fichero: el apartado o las líneas concretas.
 
-## Correspondencia entre carpetas, repositorios y workspaces
+## Correspondencia entre nombres, repositorios y workspaces
 
-Las rutas de todas las reglas son relativas a la carpeta `LOGISTA` (`Documentos\LOGISTA` en el
-portátil corporativo). En Snowsight, cada carpeta es un workspace propio (Git workspace,
-`USER$.PUBLIC."<workspace>"`).
+Las reglas nombran cada repositorio por su nombre (por ejemplo, `contratos/REQUISITOS_COMUNES_APPS.md`).
+Cada repositorio es un workspace de Snowsight conectado a Git (`USER$.PUBLIC."<workspace>"`), que
+es la copia de trabajo; no hay copias locales.
 
-| Carpeta en `LOGISTA` | Repositorio de GitHub | Workspace de Snowsight | Contenido |
+| Nombre en las reglas | Repositorio de GitHub | Workspace de Snowsight | Contenido |
 |---|---|---|---|
 | `RCL_CoCo_rules` | `RCL_CoCo_rules` | `RCL_CoCo_rules` | Estas reglas |
 | `contratos` | `contratos` | `RCL_Contratos_APPs` | Acuerdos comunes entre apps (`INDEX.md`, `REQUISITOS_COMUNES_APPS.md`) |

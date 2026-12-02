@@ -43,9 +43,3 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
   nueva, recuérdaselo al usuario.
 - Si la conversación se alarga mucho, propón abrir otra en un punto limpio (tarea terminada), con
   el fichero de la iteración al día.
-
-## Ficheros que se ignoran
-
-- El fichero `.rcl` de la raíz de `__Usuarios`: no se menciona, ni se propone moverlo, ni se lista
-  como pendiente en revisiones de claves, pendientes o resúmenes, salvo que el usuario diga lo
-  contrario.

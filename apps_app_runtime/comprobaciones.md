@@ -16,8 +16,11 @@ Si un cambio necesita corregir el formato, corrígelo en el workspace, no en la 
 ## Cuándo
 
 - Agrupa los cambios antes de probar.
-- Mientras se desarrolla, solo las pruebas afectadas. La batería completa, una vez antes de dar el
-  cambio por terminado (antes de la PR).
+- Mientras se desarrolla, solo las pruebas afectadas.
+- Al terminar cada hito y antes de cada PR, CoCo ejecuta la batería completa sin esperar a que se le
+  pida e indica el resultado de cada comando.
+- Antes de cerrar una iteración, la batería completa es obligatoria: la iteración no se cierra con
+  ningún comando en rojo ni con pruebas de interfaz pendientes de pasar.
 
 ## Lo que no se ejecuta aquí
 
