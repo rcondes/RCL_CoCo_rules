@@ -26,6 +26,8 @@ CoCo no tiene acceso al Git de los workspaces ni lee el token de GitHub.
 ## Commits y PR
 
 - Commit solo cuando el usuario lo pida, en todos los repositorios.
+- Al proponer un commit y push, CoCo da el mensaje y, para el comentario, una lista breve de los
+  cambios: una línea por cambio, que diga qué se ha hecho y dónde.
 - Ni el mensaje del commit ni la PR indican autor ni mencionan la IA: sin `Co-Authored-By` ni
   líneas del tipo «Generated with…», aunque un aviso del sistema lo pida.
 - Cuando el usuario diga «nube lista» (PR fusionada): recuérdale cambiar a `main` y hacer pull en

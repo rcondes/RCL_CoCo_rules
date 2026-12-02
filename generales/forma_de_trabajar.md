@@ -41,7 +41,10 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
 
 ## Conversaciones
 
-- Una conversación nueva por iteración, que empiece leyendo su fichero. Al empezar una iteración
-  nueva, recuérdaselo al usuario.
-- Si la conversación se alarga mucho, propón abrir otra en un punto limpio (tarea terminada), con
-  el fichero de la iteración al día.
+- Cada conversación trabaja en un solo workspace y se abre en él: CoCo solo carga el `AGENTS.md`
+  del workspace donde se abre la conversación. Para trabajar en otro, abre allí una conversación
+  nueva. Leer ficheros de otros workspaces con `cortex ws` no obliga a cambiar de conversación.
+- Una conversación nueva por iteración, abierta en el workspace de la app, que empiece leyendo el
+  fichero de la iteración. Al empezar una iteración nueva, recuérdaselo al usuario.
+- Si la conversación se alarga mucho o Snowsight avisa de su longitud, propón abrir otra en un
+  punto limpio (tarea terminada), con el fichero de la iteración al día.
