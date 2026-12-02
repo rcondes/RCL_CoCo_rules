@@ -15,6 +15,8 @@
   u opciones para que copie.
 - No pidas permiso para leer capturas ni confirmaciones intermedias de pasos ya aprobados.
 - Si dos reglas parecen chocar en un caso concreto, pregunta antes de seguir.
+- Si una petición del usuario contradice una regla o algo que pidió antes, avísale e indica cuál es
+  la contradicción. Se decide con él en cada caso antes de seguir.
 
 ## Fuentes
 
