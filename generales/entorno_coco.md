@@ -15,6 +15,13 @@ propio con terminal (Node, npm, Python) y acceso al registro de npm.
 | Commit, push y pull | No: los hace el usuario desde el panel Git (`generales/git.md`) |
 | Recordar algo entre conversaciones | No: lo que deba perdurar va a un fichero versionado (reglas, iteración o pendientes) |
 
+## El usuario no tiene terminal
+
+En el portátil corporativo no hay Node ni terminal, y Snowsight no da una al usuario. Todo lo que se
+ejecuta en una terminal (formato, lint, ortografía, tipos, pruebas, lint del SQL, instalaciones) lo
+ejecuta CoCo en el contenedor de la conversación. Nunca se le pide al usuario que ejecute un comando
+de terminal: se le ofrece ejecutarlo, o se ejecuta directamente si forma parte de la tarea.
+
 ## Rol de la conversación
 
 - El SQL de CoCo se ejecuta con el rol activo de Snowsight cuando se abrió la conversación, no con
