@@ -15,6 +15,8 @@
   u opciones para que copie.
 - No pidas permiso para leer capturas ni confirmaciones intermedias de pasos ya aprobados.
 - Si dos reglas parecen chocar en un caso concreto, pregunta antes de seguir.
+- Si una petición del usuario contradice una regla o algo que pidió antes, avísale e indica cuál es
+  la contradicción. Se decide con él en cada caso antes de seguir.
 
 ## Fuentes
 
@@ -43,9 +45,3 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
   nueva, recuérdaselo al usuario.
 - Si la conversación se alarga mucho, propón abrir otra en un punto limpio (tarea terminada), con
   el fichero de la iteración al día.
-
-## Ficheros que se ignoran
-
-- El fichero `.rcl` de la raíz de `__Usuarios`: no se menciona, ni se propone moverlo, ni se lista
-  como pendiente en revisiones de claves, pendientes o resúmenes, salvo que el usuario diga lo
-  contrario.
