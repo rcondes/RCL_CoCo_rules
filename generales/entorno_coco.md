@@ -1,0 +1,36 @@
+# Entorno de CoCo
+
+CoCo trabaja en Snowsight, desde el portátil corporativo. Cada conversación tiene un contenedor
+propio con terminal (Node, npm, Python) y acceso al registro de npm.
+
+## Qué se puede y qué no
+
+| Tarea | Aquí |
+|---|---|
+| Leer y editar ficheros de los workspaces | Sí (otros workspaces, con `cortex ws`: ver `AGENTS.md`) |
+| Consultar Snowflake con SQL | Sí, con el rol de la conversación |
+| Lint, formato, tipos y pruebas unitarias | Sí, en una copia en `/tmp` |
+| Pruebas de interfaz (Playwright), capturas y pruebas de carga | No: se anotan como pendientes en el fichero de la iteración |
+| Desplegar una app | No: se despliega con el script de cada repositorio y el usuario de servicio de la app |
+| Commit, push y pull | No: los hace el usuario desde el panel Git (`generales/git.md`) |
+| Recordar algo entre conversaciones | No: lo que deba perdurar va a un fichero versionado (reglas, iteración o pendientes) |
+
+## Rol de la conversación
+
+- El SQL de CoCo se ejecuta con el rol activo de Snowsight cuando se abrió la conversación, no con
+  el de una hoja SQL. Cambiar de rol después no afecta a una conversación abierta.
+- Antes de una consulta que dependa del rol, comprueba `SELECT CURRENT_ROLE(),
+  CURRENT_WAREHOUSE()`. Si es un rol de administración o un warehouse de PRO y la tarea es de DEV,
+  avisa al usuario antes de seguir.
+
+## Ficheros temporales
+
+- Todo lo instalado o generado en el contenedor (`/tmp`, `node_modules`, entornos virtuales) dura
+  solo la conversación. En cada conversación se vuelve a instalar.
+- Nunca se instala nada dentro de `/workspace`.
+
+## Instalaciones
+
+- Cualquier instalación, solo en `/tmp`. Indica dónde va y por qué.
+- Comprueba antes que no rompe lo ya instalado y parte de la última versión publicada; si no es
+  compatible, la más reciente que lo sea, indicando cuál y por qué.
