@@ -3,6 +3,11 @@
 Fuente única de las reglas de trabajo con CoCo. El `AGENTS.md` de cada workspace remite a este
 fichero y añade solo lo propio de ese workspace.
 
+Estas reglas son el **espejo** de las de Claude Code (`~/.claude/CLAUDE.md` y `~/.claude/rules/`,
+repositorio `claude-config`): los mismos ficheros, con el mismo contenido común. Cada fichero
+termina, si hace falta, con un apartado «Propio de CoCo» con lo que solo vale aquí; en Claude Code,
+ese apartado es «Propio de Claude Code».
+
 ## Al empezar cada conversación
 
 1. Lee este fichero y todos los de `generales/`.
@@ -71,6 +76,9 @@ van aquí: están en `contratos`.
 ## Cambios en estas reglas
 
 - Cada regla vive en un solo fichero. Antes de añadir una, comprueba que no existe ya en otro.
+- **Espejo:** al cambiar una regla común aquí, se cambia igual en las de Claude Code, y al revés,
+  cada repositorio en su rama y con su PR. Si no está claro si una regla es común o propia de un
+  entorno, va en los dos; después se corrige con el uso.
 - Lo general va en `generales/`; lo de un tipo de app, en su grupo; lo de una sola app, en el
   `AGENTS.md` de esa app.
 - Al añadir un fichero o un grupo, actualiza las tablas de este índice.

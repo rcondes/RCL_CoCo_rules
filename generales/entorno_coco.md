@@ -1,6 +1,7 @@
 # Entorno de CoCo
 
-CoCo trabaja en Snowsight, desde el portátil corporativo. Cada conversación tiene un contenedor
+CoCo trabaja en Snowsight, desde el portátil corporativo. Su equivalente en Claude Code es
+`entorno_claude.md` de `~/.claude/rules/generales/`. Cada conversación tiene un contenedor
 propio con terminal (Node, npm, Python) y acceso al registro de npm.
 
 ## Qué se puede y qué no

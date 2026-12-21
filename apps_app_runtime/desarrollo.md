@@ -15,10 +15,10 @@
 - **Reutiliza antes de escribir.** Busca lógica parecida en el proyecto y reutilízala. Cuando
   aparece un segundo uso, mueve la función común a su módulo propietario en lugar de duplicarla.
   Anota en el fichero de la iteración qué se ha reutilizado.
-- **Cambios quirúrgicos.** Lo nuevo no rompe nada de lo que ya funciona. Al tocar código compartido,
-  conserva su comportamiento (parámetros nuevos opcionales con el valor de antes) y compruébalo con
-  la batería completa. Reorganizar código existente solo con una justificación clara, explicada en
-  el resumen.
+- **Cambios quirúrgicos.** Lo nuevo no rompe nada de lo que ya funciona en la app ni, si genera
+  scripts, causa problemas en Snowflake al ejecutarlos. Al tocar código compartido, conserva su
+  comportamiento (parámetros nuevos opcionales con el valor de antes) y compruébalo con la batería
+  completa. Reorganizar código existente solo con una justificación clara, explicada en el resumen.
 - **Consultas a Snowflake por cada objeto de una petición:** en paralelo (`Promise.all`), como los
   módulos que ya lo hacen; nunca `await` dentro de un bucle sobre los objetos.
 - **Errores:** nunca `.catch(() => valor)` sin filtrar. Solo los errores de Snowflake se convierten
@@ -37,5 +37,8 @@
 ## Despliegue
 
 - Se despliega siempre con el script del repositorio y el usuario de servicio de la app, nunca con
-  el usuario de una persona (`contratos/REQUISITOS_COMUNES_APPS.md`, D1 y D4). CoCo no
-  despliega.
+  el usuario de una persona (`contratos/REQUISITOS_COMUNES_APPS.md`, D1 y D4).
+
+## Propio de CoCo
+
+- CoCo no despliega.

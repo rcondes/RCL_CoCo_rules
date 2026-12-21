@@ -39,7 +39,7 @@ documentación personal, salvo donde se indica.
 - Nada versionado de una app (código, `docs/`, README, pruebas, scripts) hace referencia a
   `DocumentacionTransversal` ni a `docs_personales/`. Excepciones: nombrar `docs_personales/` como
   carpeta excluida en la configuración de una herramienta (`cspell.json`, `app.yml`) y el
-  `AGENTS.md` de la raíz de cada workspace.
+  `AGENTS.md` de la raíz de cada repositorio.
 - La documentación personal sí puede enlazar la del repositorio.
 
 ## Documento de instalación
