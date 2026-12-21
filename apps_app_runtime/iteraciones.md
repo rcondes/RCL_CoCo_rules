@@ -1,7 +1,7 @@
 # Iteraciones y documentación personal
 
-La documentación personal de cada app está en `DocumentacionTransversal/<app>/` (workspace
-`RCL_DOC_APPs`). No forma parte del repositorio de la app.
+La documentación personal de cada app está en `DocumentacionTransversal/<app>/`. No forma parte del
+repositorio de la app.
 
 ## Qué contiene
 
@@ -12,7 +12,7 @@ personal nuevo, comprueba que su contenido no va en `docs/`.
 
 | Fichero | Contenido |
 |---|---|
-| `iteraciones/ITERACION_<TEMA>.md` | Una por iteración: objetivo, puntos con su estado, criterios, decisiones y lo reutilizado. Es el traspaso entre conversaciones: mantenlo al día. Si tiene un tema, el nombre lo indica, no solo el número |
+| `iteraciones/ITERACION_<TEMA>.md` | Una por iteración: objetivo, puntos con su estado, criterios, decisiones y lo reutilizado. Es el traspaso entre sesiones: mantenlo al día. Si tiene un tema, el nombre lo indica (`iteracion_0c_mejoras_seguridad.md`), no solo el número |
 | `PENDIENTES.md` | Todo lo pendiente fuera de la iteración en curso: bloqueos para producción, comprobaciones con la app desplegada, decisiones, desarrollo y «Temas aparcados». Solo lo pendiente: lo que se hace, se quita |
 | `RIESGOS.md` | Riesgos aceptados, cada uno con por qué se acepta y cuándo revisarlo |
 
@@ -33,7 +33,7 @@ salga, anótalo en el fichero de la iteración y resúmeselo al usuario:
    (teclado, foco, anuncios a lectores de pantalla).
 3. **Redundancia:** ¿hay algo duplicado o que se pueda simplificar? Con los criterios de
    `desarrollo.md`.
-4. **Facilidad de uso:** ¿la interfaz es amigable y sencilla?
+4. **Facilidad de uso:** ¿la interfaz es amigable y sencilla? Revisando las capturas.
 5. **Seguridad:** ¿hay brechas (validación en el servidor, permisos, datos sensibles en pantallas,
    registros o descargas)?
 6. **Requisitos comunes:** ¿cumple los apartados afectados de
@@ -53,10 +53,10 @@ Un error o riesgo que una app descubre y que puede afectar también a otras se a
 `DocumentacionTransversal/general/hallazgos_comunes/HALLAZGOS_COMUNES.md`, con su causa, su
 corrección y qué comprobar, como encargo para las demás. Cada app lo examina, lo anota en su
 iteración y quita su nombre de «Pendiente en»; la última, o la primera que la vea caducada (120
-días), borra la entrada o la deja en una línea en «Lecciones». Las apps y su estado están en
-`general/APPS.md`. Se mira al empezar cada iteración y en la revisión al terminar un módulo
-(pregunta 10). El procedimiento está en el propio documento. Es de uso interno: la documentación de
-las apps no lo menciona; sí la personal.
+días), borra la entrada o la deja en una línea en «Lecciones». Las apps y su estado (las
+decomisadas no participan) están en `general/APPS.md`. Se mira al empezar cada iteración y en la
+revisión al terminar un módulo (pregunta 10). El procedimiento está en el propio documento. Es de
+uso interno: la documentación de las apps no lo menciona; sí la personal.
 
 ## Revisión de las pruebas al cerrar cada iteración
 
@@ -68,8 +68,14 @@ el usuario lo apruebe.
 ## Cierre de una iteración
 
 1. Las dos revisiones anteriores, antes de que el usuario fusione la última PR de la iteración, para
-   que lo que salga vaya en esa misma PR.
+   que lo que salga vaya en esa misma PR. El resumen en PDF, el paso a `PENDIENTES.md` y
+   `RIESGOS.md` y el renombrado pueden ir después.
 2. Lo que quede pendiente pasa a `PENDIENTES.md`, y los riesgos que se acepten, a `RIESGOS.md`.
 3. El fichero se renombra con el prefijo `_fin_` (`_fin_ITERACION_<TEMA>.md`).
 4. Se borran los scripts de prueba de la documentación personal cuyos resultados ya estén anotados
    en el fichero `_fin_`.
+
+## Propio de CoCo
+
+- `DocumentacionTransversal` es el workspace `RCL_DOC_APPs`; se lee y se escribe con `cortex ws`
+  (`AGENTS.md`).

@@ -34,13 +34,18 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
 
 ## Cambios
 
-- Enseña siempre la diferencia antes de aplicar un cambio.
 - En toda propuesta de refactorización o de calidad, indica el beneficio y el coste de cada cambio.
 - Lee solo lo necesario (el apartado o las líneas concretas, no ficheros enteros) y filtra las
   salidas largas de los comandos.
 
-## Conversaciones
+## Registro de lo hecho
 
+Cuando el usuario lo pida, resume los cambios del día en una línea por cambio (qué se ha cambiado y
+por qué), para su fichero `CAMBIOS.txt`.
+
+## Propio de CoCo
+
+- Enseña siempre la diferencia antes de aplicar un cambio.
 - Cada conversación trabaja en un solo workspace y se abre en él: CoCo solo carga el `AGENTS.md`
   del workspace donde se abre la conversación. Para trabajar en otro, abre allí una conversación
   nueva. Leer ficheros de otros workspaces con `cortex ws` no obliga a cambiar de conversación.
@@ -48,8 +53,3 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
   fichero de la iteración. Al empezar una iteración nueva, recuérdaselo al usuario.
 - Si la conversación se alarga mucho o Snowsight avisa de su longitud, propón abrir otra en un
   punto limpio (tarea terminada), con el fichero de la iteración al día.
-
-## Registro de lo hecho
-
-Cuando el usuario lo pida, resume los cambios del día en una línea por cambio (qué se ha cambiado y
-por qué), para su fichero `CAMBIOS.txt`.

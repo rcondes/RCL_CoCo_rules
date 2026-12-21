@@ -6,10 +6,10 @@
   solo para pruebas.
 - Las consultas de solo lectura (`SELECT`, `SHOW`, `DESCRIBE`) para comprobar algo sí se pueden
   ejecutar sin preguntar.
-- **Tareas con `ACCOUNTADMIN`:** solo sobre objetos ligados al 100 % a la app, nunca sobre los de
-  otros equipos. Antes, el script completo revisado con el usuario, con la documentación oficial de
-  cada sentencia, a quién afecta, cómo deshacerlo y una comprobación antes y otra después. Ante
-  cualquier duda, pregunta.
+- **Tareas con `ACCOUNTADMIN`** (el usuario lo tiene desde el 21/12/2026): solo sobre objetos
+  ligados al 100 % a la app, nunca sobre los de otros equipos. Antes, el script completo revisado
+  con el usuario, con la documentación oficial de cada sentencia, a quién afecta, cómo deshacerlo y
+  una comprobación antes y otra después. Ante cualquier duda, pregunta.
 
 ## Un solo entorno
 
@@ -21,8 +21,9 @@
 
 ## Apps
 
-- Toda app cumple `contratos/REQUISITOS_COMUNES_APPS.md`. Lee el apartado afectado antes de diseñar
-  o cambiar roles, objetos, conexiones, SQL, despliegue o seguridad web.
+- Toda app cumple `contratos/REQUISITOS_COMUNES_APPS.md` (con el resto de acuerdos entre apps en
+  `contratos/INDEX.md`). Lee el apartado afectado antes de diseñar o cambiar roles, objetos,
+  conexiones, SQL, despliegue o seguridad web.
 - Si una app necesita apartarse de un requisito, o hay que añadir o cambiar uno, propón el cambio en
   ese fichero y pide aprobación. No lo apliques en la app hasta entonces.
 - Cada app tiene sus propios roles: no mezcles sus decisiones con las de otra app.
