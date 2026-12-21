@@ -50,10 +50,10 @@ Válidas en cualquier conversación y cualquier proyecto.
 
 | Fichero | Contenido |
 |---|---|
-| `generales/forma_de_trabajar.md` | Idioma, tono, preguntas, fuentes y pendientes |
+| `generales/forma_de_trabajar.md` | Idioma, tono, preguntas, fuentes, pendientes y registro de lo hecho |
 | `generales/documentacion.md` | Reglas de redacción de toda la documentación |
 | `generales/git.md` | Ramas, commits, PR y reparto entre CoCo y el usuario |
-| `generales/snowflake.md` | Objetos, entornos, credenciales y scripts SQL |
+| `generales/snowflake.md` | Objetos, `ACCOUNTADMIN`, entorno único y despliegues, credenciales y scripts SQL |
 | `generales/entorno_coco.md` | Límites del entorno de CoCo, rol de la conversación e instalaciones |
 
 ## Grupos de apps

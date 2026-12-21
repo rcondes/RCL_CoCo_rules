@@ -48,3 +48,8 @@ aprobado: se hace sin preguntar y se cita. No incluye contenido no oficial de te
   fichero de la iteración. Al empezar una iteración nueva, recuérdaselo al usuario.
 - Si la conversación se alarga mucho o Snowsight avisa de su longitud, propón abrir otra en un
   punto limpio (tarea terminada), con el fichero de la iteración al día.
+
+## Registro de lo hecho
+
+Cuando el usuario lo pida, resume los cambios del día en una línea por cambio (qué se ha cambiado y
+por qué), para su fichero `CAMBIOS.txt`.

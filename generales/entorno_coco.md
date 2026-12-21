@@ -28,8 +28,8 @@ de terminal: se le ofrece ejecutarlo, o se ejecuta directamente si forma parte d
 - El SQL de CoCo se ejecuta con el rol activo de Snowsight cuando se abrió la conversación, no con
   el de una hoja SQL. Cambiar de rol después no afecta a una conversación abierta.
 - Antes de una consulta que dependa del rol, comprueba `SELECT CURRENT_ROLE(),
-  CURRENT_WAREHOUSE()`. Si es un rol de administración o un warehouse de PRO y la tarea es de DEV,
-  avisa al usuario antes de seguir.
+  CURRENT_WAREHOUSE()`. Si es un rol de administración y la tarea no lo necesita, avisa al usuario
+  antes de seguir.
 
 ## Ficheros temporales
 
