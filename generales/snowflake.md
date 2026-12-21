@@ -2,18 +2,22 @@
 
 ## Objetos
 
-- No crees ni modifiques objetos de Snowflake salvo que el usuario lo pida expresamente. Tampoco en
-  DEV y tampoco solo para pruebas.
+- No crees ni modifiques objetos de Snowflake salvo que el usuario lo pida expresamente. Tampoco
+  solo para pruebas.
 - Las consultas de solo lectura (`SELECT`, `SHOW`, `DESCRIBE`) para comprobar algo sí se pueden
   ejecutar sin preguntar.
+- **Tareas con `ACCOUNTADMIN`:** solo sobre objetos ligados al 100 % a la app, nunca sobre los de
+  otros equipos. Antes, el script completo revisado con el usuario, con la documentación oficial de
+  cada sentencia, a quién afecta, cómo deshacerlo y una comprobación antes y otra después. Ante
+  cualquier duda, pregunta.
 
-## Entornos
+## Un solo entorno
 
-- DEV y PRO son iguales: mismos usuarios y misma estructura de roles. Solo cambian los objetos
-  propios de cada entorno (prefijos `DEV_` y `PRO_`), el aviso de entorno que la app muestra en DEV
-  y que PRO recibe solo versiones consolidadas.
-- No propongas configuraciones «solo para pruebas» en DEV. Si detectas una diferencia entre DEV y
-  PRO, señálala y propón cómo quitarla.
+- Cada app se despliega una vez en la cuenta y sus objetos no llevan prefijo de entorno (`DEV_`,
+  `PRO_`). La transición está en `DocumentacionTransversal/general/iteraciones/iteracion_entorno_unico.md`.
+- No propongas configuraciones ni crees objetos solo para pruebas.
+- **Despliegues reversibles:** solo desde `main` actualizado y sin cambios locales; el código se
+  revierte con Git y, en Snowflake, cada cambio lleva preparado antes el script que lo deshace.
 
 ## Apps
 

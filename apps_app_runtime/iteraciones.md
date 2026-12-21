@@ -40,7 +40,23 @@ salga, anótalo en el fichero de la iteración y resúmeselo al usuario:
    `contratos/REQUISITOS_COMUNES_APPS.md`?
 7. **Documentación de la app:** ¿están al día las guías, el README y la instalación?
 8. **Rendimiento** (solo si el módulo procesa volumen: ficheros, lotes, listas largas): ¿responde
-   bien con el máximo que admite? Se mide en la app desplegada en DEV.
+   bien con el máximo que admite? Se mide en la app desplegada.
+9. **Identidad visual** (solo si el módulo cambia la interfaz o los ficheros exportados): ¿cumple
+   `DocumentacionTransversal/general/IDENTIDAD_VISUAL_APPS.md`? Lo que no cumpla va a
+   `PENDIENTES.md`; la guía no se modifica desde las apps.
+10. **Hallazgos comunes:** ¿hay entradas de `HALLAZGOS_COMUNES.md` pendientes en esta app? ¿Se ha
+    corregido algún error relevante que pueda afectar a otras apps? Si es así, se añade la entrada.
+
+## Hallazgos comunes entre apps
+
+Un error o riesgo que una app descubre y que puede afectar también a otras se anota en
+`DocumentacionTransversal/general/hallazgos_comunes/HALLAZGOS_COMUNES.md`, con su causa, su
+corrección y qué comprobar, como encargo para las demás. Cada app lo examina, lo anota en su
+iteración y quita su nombre de «Pendiente en»; la última, o la primera que la vea caducada (120
+días), borra la entrada o la deja en una línea en «Lecciones». Las apps y su estado están en
+`general/APPS.md`. Se mira al empezar cada iteración y en la revisión al terminar un módulo
+(pregunta 10). El procedimiento está en el propio documento. Es de uso interno: la documentación de
+las apps no lo menciona; sí la personal.
 
 ## Revisión de las pruebas al cerrar cada iteración
 

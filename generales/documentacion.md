@@ -31,6 +31,8 @@ documentación personal, salvo donde se indica.
 - Cada concepto se explica entero en un solo documento; los demás lo mencionan lo mínimo y enlazan
   a él. Si no está claro cuál es el propietario, se decide con el usuario.
 - El README es mínimo: qué es, cómo arrancar e índice de documentos con su propietario.
+- `contratos` contiene solo lo común a más de una app o a la cuenta. Lo exclusivo de una app va en
+  su documentación.
 
 ## Separación entre repositorio y documentación personal
 

@@ -27,3 +27,6 @@ Si un cambio necesita corregir el formato, corrígelo en el workspace, no en la 
 - Pruebas de interfaz (Playwright), capturas y pruebas de carga. Se anotan como pendientes en el
   fichero de la iteración, con el navegador que requieren (Chromium con móvil y tableta en cada
   batería completa; Edge, una vez por iteración, antes de la última PR y antes de desplegar).
+- Una prueba de interfaz que escribas aquí no se puede ejecutar: copia cada expectativa (foco,
+  textos, qué conserva el formulario tras «Nueva operación») de una prueba existente que compruebe
+  lo mismo, sin deducirla, y márcala «sin ejecutar» en el fichero de la iteración.

@@ -19,6 +19,11 @@
   conserva su comportamiento (parámetros nuevos opcionales con el valor de antes) y compruébalo con
   la batería completa. Reorganizar código existente solo con una justificación clara, explicada en
   el resumen.
+- **Consultas a Snowflake por cada objeto de una petición:** en paralelo (`Promise.all`), como los
+  módulos que ya lo hacen; nunca `await` dentro de un bucle sobre los objetos.
+- **Errores:** nunca `.catch(() => valor)` sin filtrar. Solo los errores de Snowflake se convierten
+  en un aviso; el resto se deja subir para que se muestre.
+- **Límites y valores fijos:** siempre su constante, nunca el número escrito.
 
 ## No crecer sin beneficio
 
@@ -31,6 +36,6 @@
 
 ## Despliegue
 
-- Se despliega siempre con el script del repositorio y el usuario de servicio de cada entorno,
-  nunca con el usuario de una persona (`contratos/REQUISITOS_COMUNES_APPS.md`, D1 y D4). CoCo no
+- Se despliega siempre con el script del repositorio y el usuario de servicio de la app, nunca con
+  el usuario de una persona (`contratos/REQUISITOS_COMUNES_APPS.md`, D1 y D4). CoCo no
   despliega.

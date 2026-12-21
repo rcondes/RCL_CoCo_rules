@@ -31,6 +31,9 @@ CoCo no tiene acceso al Git de los workspaces ni lee el token de GitHub.
 ## Commits y PR
 
 - Commit solo cuando el usuario lo pida, en todos los repositorios.
+- Antes de pedir el commit, revisa la diferencia y quita lo que no es del cambio: los ficheros
+  `.folder` vacíos que crea Snowsight al crear una carpeta y `package-lock.json` si `package.json`
+  no ha cambiado (el npm del contenedor lo reescribe).
 - Al proponer un commit y push, CoCo da el mensaje y, para el comentario, una lista breve de los
   cambios: una línea por cambio, que diga qué se ha hecho y dónde.
 - Ni el mensaje del commit ni la PR indican autor ni mencionan la IA: sin `Co-Authored-By` ni
