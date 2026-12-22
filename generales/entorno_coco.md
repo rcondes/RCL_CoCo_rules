@@ -10,7 +10,7 @@ propio con terminal (Node, npm, Python) y acceso al registro de npm.
 |---|---|
 | Leer y editar ficheros de los workspaces | Sí (otros workspaces, con `cortex ws`: ver `AGENTS.md`) |
 | Consultar Snowflake con SQL | Sí, con el rol de la conversación |
-| Lint, formato, tipos y pruebas unitarias | Sí, en una copia en `/tmp` |
+| Lint, formato, tipos y pruebas unitarias | Sí, en una copia en `/tmp`. El contenedor tiene `/snowflake/session/token`: una app de App Runtime puede creerse desplegada al ejecutar las pruebas, así que las pruebas bloquean las conexiones a Snowflake. vitest se ejecuta con `--maxWorkers=2` |
 | Pruebas de interfaz (Playwright) y capturas | Por comprobar con las apps: el contenedor tiene Chromium en `/usr/bin/chromium` (la descarga de navegadores de Playwright está bloqueada). Edge y WebKit, no: se anotan como pendientes en el fichero de la iteración |
 | Pruebas de carga contra la app desplegada | No: el contenedor no llega a la URL de la app (lo bloquea su proxy de salida). Se anotan como pendientes en el fichero de la iteración |
 | Desplegar una app | No: se despliega con el script de cada repositorio y el usuario de servicio de la app |
@@ -36,6 +36,8 @@ de terminal: se le ofrece ejecutarlo, o se ejecuta directamente si forma parte d
 
 - Todo lo instalado o generado en el contenedor (`/tmp`, `node_modules`, entornos virtuales) dura
   solo la conversación. En cada conversación se vuelve a instalar.
+- Si el contenedor se queda sin memoria, se reinicia y borra `/tmp`. Por eso vitest se ejecuta con
+  `--maxWorkers=2`.
 - Nunca se instala nada dentro de `/workspace`.
 
 ## Instalaciones
