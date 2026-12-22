@@ -63,6 +63,8 @@ CoCo no tiene acceso al Git de los workspaces ni lee el token de GitHub.
   creada y abierta para ese cambio en cada workspace afectado, y esperar su confirmación.
 - Al proponer un commit y push, CoCo da el mensaje y, para el comentario, una lista breve de los
   cambios: una línea por cambio, que diga qué se ha hecho y dónde.
+- El mensaje del commit no lleva `«»`, `?`, `=` ni `;`. El panel Git de Snowsight falló al hacer
+  push con ellos («Cannot destructure property 'inlineRepr'…», 22/12/2026) y funcionó al quitarlos.
 - Antes de pedir el commit, revisa la diferencia y quita lo que no es del cambio: los ficheros
   `.folder` vacíos que crea Snowsight al crear una carpeta y `package-lock.json` si `package.json`
   no ha cambiado (el npm del contenedor lo reescribe).
