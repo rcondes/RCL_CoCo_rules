@@ -25,6 +25,10 @@ documentación personal, salvo donde se indica.
 - Nunca nombres reales de bases de datos, esquemas, tablas u otros objetos en la documentación de
   los repositorios ni en los comentarios: siempre genéricos. Los nombres reales solo van en la
   documentación personal (`DocumentacionTransversal`).
+- Ningún documento (de los repositorios, personal, contratos o reglas), comentario, mensaje de
+  commit ni PR incluye la identificación del usuario (nombre, correo, usuario de GitHub o de
+  Snowflake) ni la del asistente como autor (CoCo, Claude o su modelo). Se escribe «el usuario» o
+  «el desarrollador».
 
 ## Un solo propietario por concepto
 
