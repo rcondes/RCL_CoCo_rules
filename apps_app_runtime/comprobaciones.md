@@ -8,6 +8,9 @@ indique su `AGENTS.md`). Las pruebas de interfaz (Playwright) y la de carga, con
 `AGENTS.md` de cada app. Indica el resultado de cada comando y, si alguno falla, las últimas líneas
 de su salida.
 
+Las pruebas no se conectan a Snowflake: `tests/setup.ts` hace fallar las conexiones del driver y
+no da por buena la sesión de App Runtime (`/snowflake/session/token`).
+
 ## Cuándo
 
 - Agrupa los cambios antes de probar.
