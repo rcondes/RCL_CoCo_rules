@@ -68,8 +68,8 @@ el usuario lo apruebe.
 ## Cierre de una iteración
 
 1. Las dos revisiones anteriores, antes de que el usuario fusione la última PR de la iteración, para
-   que lo que salga vaya en esa misma PR. El resumen en PDF, el paso a `PENDIENTES.md` y
-   `RIESGOS.md` y el renombrado pueden ir después.
+   que lo que salga vaya en esa misma PR. El paso a `PENDIENTES.md` y `RIESGOS.md` y el
+   renombrado pueden ir después.
 2. Lo que quede pendiente pasa a `PENDIENTES.md`, y los riesgos que se acepten, a `RIESGOS.md`.
 3. El fichero se renombra con el prefijo `_fin_` (`_fin_ITERACION_<TEMA>.md`).
 4. Se borran los scripts de prueba de la documentación personal cuyos resultados ya estén anotados
